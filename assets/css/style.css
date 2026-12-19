@@ -1118,23 +1118,35 @@ footer {
         padding: 22px;
     }
 }
-/* Profile Image */
+/* ABOUT PAGE FORMAL PROFILE IMAGE */
 
-.profile-image {
-    width: 320px;
-    height: 420px;
-    overflow: hidden;
-    border-radius: 160px 160px 20px 20px;
-    border: 3px solid #B08968;
-    margin: 0 auto 25px;
+.formal-profile {
+    text-align: center;
+    margin: 40px auto 50px;
 }
 
-.profile-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
+.formal-profile img {
+    width: 250px;
+    height: 330px;
+    object-fit: contain;
+    object-position: center;
+    padding: 8px;
+    box-sizing: border-box;
+
+    background: #2a1111;
+    border: 3px solid #E0C04C;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+
     display: block;
+    margin: 0 auto 15px;
+}
+
+.formal-profile p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
 }
 
 /* Academic Result Section */
@@ -1172,29 +1184,6 @@ footer {
     border-radius: 8px;
 }
 
-/* Formal Profile Image */
-
-.formal-profile {
-    text-align: center;
-    margin: 40px auto 50px;
-}
-
-.formal-profile img {
-    width: 250px;
-    height: 320px;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 15px;
-    border: 3px solid #E0C04C;
-    display: block;
-    margin: 0 auto 15px;
-}
-
-.formal-profile p {
-    font-size: 12px;
-    letter-spacing: 3px;
-    font-weight: bold;
-}
 /* Evidence Images */
 .evidence-image-placeholder {
     padding: 15px;
@@ -1208,4 +1197,84 @@ footer {
     display: block;
     margin: 0 auto;
     border-radius: 8px;
+}
+/* CODEX Involvement Image Frame */
+
+.involvement-image {
+    max-width: 480px;
+    margin: 25px auto;
+    padding: 12px;
+
+    background: #2a1111;
+    border: 2px solid #E0C04C;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.involvement-image img {
+    width: 100%;
+    max-height: 400px;
+
+    object-fit: contain;
+    display: block;
+    margin: auto;
+
+    border-radius: 10px;
+}
+/* Co-curricular Involvement Section */
+
+.involvement-section {
+    margin-top: 80px;
+    text-align: center;
+}
+/* ABOUT PAGE FORMAL PROFILE IMAGE */
+
+.formal-profile {
+    text-align: center;
+    margin: 40px auto 50px;
+}
+
+.formal-profile img {
+    width: 250px;
+    height: 330px;
+    object-fit: contain;
+    object-position: center;
+    padding: 8px;
+    box-sizing: border-box;
+
+    background: #2a1111;
+    border: 3px solid #E0C04C;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.formal-profile p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+/* HOME PAGE PROFILE IMAGE - ARCH FRAME */
+
+.profile-image {
+    width: 320px;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 160px 160px 20px 20px;
+    border: 3px solid #B08968;
+    margin: 0 auto 25px;
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
 }
