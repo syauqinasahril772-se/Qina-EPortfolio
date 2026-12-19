@@ -1278,3 +1278,31 @@ footer {
     object-position: center top;
     display: block;
 }
+/* FIX CODEX IMAGE FRAME */
+
+.about-section .involvement-image {
+    width: 100%;
+    max-width: 480px;
+    height: 400px;
+    margin: 25px auto;
+    padding: 12px;
+
+    background: #2a1111;
+    border: 2px solid #E0C04C;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-section .involvement-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
